@@ -1,4 +1,4 @@
-# Video-Editor-Bot-V22
+# underhanded
 🤓 A Powerful Telegram Video Editor Bot.🛠️Advance Features like Video Merging, Video Trimming, Video Hevc/Fast Compressor, Video Renamer, Video Screenshot Generator, Video Watermark Adder, Video Encoder, Video Subtitle Extractor Adder, Video Audio Extractor Adder, Video Convert file/Video, Video Archiver (tar,rar,Zip),Archive Extractor, Direct Download link Generator,Url Uploader html (mx-player,Zee 5,Hotstar,Voot,Sony etc.), Video Metadata, Video Information, With Permanent Thumbnail Support 📌 
 
 ### Demo Bot:
@@ -30,7 +30,7 @@
 - [X] Log Channel Added
 
 ### Deploy on Heruko
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Doctorstra/Video-Editor-Bot-V22)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Doctorstra/underhanded)
 
 
 ### Deploy on Railway
@@ -47,9 +47,9 @@
 
 #### The Hard Way 🤕
 ```sh
-git clone https://github.com/Doctorstra/Video-Editor-Bot-V22)
+git clone https://github.com/Doctorstra/underhanded)
 
-cd Video-Editor-Bot-V22
+cd underhanded
 virtualenv -p python3 VENV
 . ./VENV/bin/activate
 pip3 install -r requirements.txt
@@ -64,7 +64,7 @@ python3 bot.py
 
 <b>🧰 Project Structure</b>
 
-Video-Editor-Bot-V22/
+underhanded/
 │
 ├── bot/
 │   ├── handlers/
